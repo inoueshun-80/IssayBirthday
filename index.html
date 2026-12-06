@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>美味しんぼ 聖地巡礼マップ</title>
+    <link rel="stylesheet" href="oishinbo.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">美味しんぼ <span>GOURMET MAP</span></div>
+      <p>漫画に登場した名店を訪ねる</p>
+    </header>
+
+    <main>
+      <section class="sidebar">
+        <h2>京都の名店を探す</h2>
+        <input
+          id="search"
+          type="text"
+          placeholder="店名・料理・エピソードで検索"
+        />
+
+        <div class="filters">
+          <button class="active" data-filter="all">すべて</button>
+          <button data-filter="料理">料理</button>
+          <button data-filter="和菓子">和菓子</button>
+          <button data-filter="その他">その他</button>
+        </div>
+
+        <div id="shop-list"></div>
+      </section>
+
+      <section class="map-area">
+        <div id="map"></div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="oishinbo.js"></script>
+  </body>
+</html>
